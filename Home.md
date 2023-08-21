@@ -6,8 +6,7 @@ and [ZeroFormatter](https://github.com/neuecc/ZeroFormatter) for this purpose. T
 available as nuGet packages.
 
 
-`
-using Parlo.Packets;
+` using Parlo.Packets;
 using ZeroFormatter;
 
 namespace ParloProtocol
@@ -97,8 +96,7 @@ namespace ParloProtocol
         [Index(0)]
         public string SessionProof = default!;
     }
-}
-`
+} `
 
 `
 using Parlo;
