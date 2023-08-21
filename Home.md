@@ -366,7 +366,9 @@ namespace ParloProtocol
 NetworkException:
 
 
-```namespace TSOProtocol
+```
+
+namespace ParloProtocol
 {
     /// <summary>
     /// Thrown when something network-related goes awry!
