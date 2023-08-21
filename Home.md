@@ -99,7 +99,8 @@ namespace ParloProtocol
 }
 `
 
-`using Parlo;
+`
+using Parlo;
 using Parlo.Packets;
 using SecureRemotePassword;
 using System.Collections.Concurrent;
