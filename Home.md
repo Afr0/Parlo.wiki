@@ -98,7 +98,7 @@ namespace ParloProtocol
     }
 } ```
 
-`
+```
 using Parlo;
 using Parlo.Packets;
 using SecureRemotePassword;
@@ -201,8 +201,9 @@ namespace ParloProtocol
         }
     }
 }
-`
-`
+```
+
+```
 using Parlo;
 using Parlo.Packets;
 using SecureRemotePassword;
@@ -351,9 +352,9 @@ namespace ParloProtocol
         }
     }
 }
-`
+```
 
-`namespace ParloProtocol
+```namespace ParloProtocol
 {
     /// <summary>
     /// Thrown when something network-related goes awry!
@@ -370,4 +371,4 @@ namespace ParloProtocol
         }
     }
 }
-`
+```
