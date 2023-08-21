@@ -5,7 +5,7 @@ The following example uses [SRP.NET](https://github.com/secure-remote-password/s
 and [ZeroFormatter](https://github.com/neuecc/ZeroFormatter) for this purpose. They are
 available as nuGet packages.
 
-`using Parlo.Packets;
+```using Parlo.Packets;
 using ZeroFormatter;
 
 namespace TSOProtocol
@@ -95,4 +95,4 @@ namespace TSOProtocol
         [Index(0)]
         public string SessionProof = default!;
     }
-}`
+}```
