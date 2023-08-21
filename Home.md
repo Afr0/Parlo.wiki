@@ -95,12 +95,14 @@ namespace TSOProtocol
         [Index(0)]
         public string SessionProof = default!;
     }
-} ```
+} 
+```
+
 
 ClientNetworkManager:
 
-`/*using GonzoNet;
-using GonzoNet.Packets;*/
+
+```
 using Parlo;
 using Parlo.Packets;
 using SecureRemotePassword;
@@ -249,4 +251,4 @@ namespace TSOProtocol
         }
     }
 }
-`
+```
