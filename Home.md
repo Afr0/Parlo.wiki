@@ -172,8 +172,11 @@ namespace ParloProtocol
             LoginArgs.Username = Username;
             LoginArgs.Password = Password;
 
-            PacketHandlers.Register((byte)AuthPacketIDs.ServerInitialAuthResponse, false, 
-                new OnPacketReceived(Client_OnReceivedData));
+            if (PacketHandlers.Get((byte)AuthPacketIDs.ServerInitialAuthResponse) == null)
+            {
+                PacketHandlers.Register((byte)AuthPacketIDs.ServerInitialAuthResponse, false,
+                    new OnPacketReceived(Client_OnReceivedData));
+            }
 
             m_NetworkingTask = Task.Run(async () => { await m_Client.ConnectAsync(LoginArgs); });
         }
